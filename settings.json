@@ -1,0 +1,25 @@
+{
+  "edit_predictions": {
+    "mode": "eager",
+    "copilot": {
+      "proxy": null,
+      "proxy_no_verify": null,
+      "enterprise_uri": null
+    },
+    "enabled_in_text_threads": false
+  },
+  "ui_font_size": 14,
+  "ui_font_family": "PlemolJP Console NF",
+  "buffer_font_size": 13,
+  "buffer_font_family": "PlemolJP Console NF",
+  "buffer_line_height": "standard",
+  "cursor_shape": "block",
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Github Dark"
+  },
+  "features": {
+    "edit_prediction_provider": "copilot"
+  }
+}
